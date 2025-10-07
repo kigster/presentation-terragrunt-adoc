@@ -1,0 +1,7 @@
+.idea
+.vscode
+**/.DS_Store
+/reveal.js
+/asciidoctor-reveal.js
+presentation.html
+.bundle/gems

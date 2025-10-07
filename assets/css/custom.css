@@ -1,0 +1,42 @@
+@import url('./assets/fonts/FantasqueSansMono.css');
+@import url('./assets/fonts/Dosis.css');
+@import url('./assets/fonts/Agdasima.css');
+
+.reveal {
+    --r-code-font: 'Fantasque Sans Mono', monospace;
+    --r-main-font: 'Dosis', sans-serif;
+    --r-heading-font: 'Agdasima', sans-serif;
+}
+
+.reveal .slide-background {
+    background-color: #3c3c3c !important;
+}
+
+.reveal pre code {
+    border: 1px solid #000000 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    padding: 10px !important;
+}
+
+.reveal section.title {
+    h1 {
+        color: #F0A030 !important;
+        text-transform: uppercase;
+        font-weight: 400;
+        font-size: 2.2em;
+        text-shadow: 2px 2px 10px #000000;
+    }
+}
+
+.reveal h2 {
+    text-transform: capitalize;
+    color: #ffb855;  
+    text-shadow: 2px 2px 10px #000000;
+}
+
+.reveal section.title small {
+    margin-top: 15.3em;
+    font-weight: bold;
+    color: white;
+}

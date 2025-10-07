@@ -1,0 +1,55 @@
+= Ruby 
+:revealjs_parallaxBackgroundImage: assets/img/gemini-ruby-galaxy.jpg
+:revealjs_parallaxBackgroundSize: 100%
+:revealjs_slideNumber: true
+:revealjs_title_image: 'assets/img/gemini-ruby-galaxy.jpg'
+:revealjs_hash: true
+:revealjs_progress: true
+:customcss: assets/css/custom.css
+:source-highlighter: highlight.js
+:highlightjs-languages: yaml, ruby, bash
+:revealjs-theme: league
+
+
+[transition=zoom, %notitle]
+== Ruby 3.4 has
+
+* Threads
+* Fiber
+* Fiber Scheduler
+* Fiber Pool
+* Fiber Queue
+* Fiber Pool
+
+[transition-speed=fast, %notitle]
+== Slide Two
+
+\[\begin{aligned} \dot{x} &amp; = \sigma(y-x) \\ \dot{y} &amp; = \rho x - y -
+  xz \\ \dot{z} &amp; = -\beta z + xy \end{aligned} \]
+
+[.notes]
+--
+* tell anecdote
+* make a point
+--
+
+== An Example of Thread Unsafe Operations
+
+[source,ruby]
+----
+require 'benchmark'
+
+input = ('a'..'z').map { |letter| [letter, letter] }.to_h
+
+puts Benchmark.measure {
+  500_000.times do
+    input.map { |key, value| [key.to_sym, value] }.to_h
+  end
+}
+----
+
+[.notes]
+--
+* tell anecdote
+* make a point
+--

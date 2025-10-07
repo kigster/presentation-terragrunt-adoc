@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# vim: ft=bash
+# @description 
+#   This script converts any PNGs in this folder into 80% quality JPG and 
+#   then removes the original PNG.
+
+declare -a files
+mapfile -t files < <(find . -name '*.png')
+
+for file in "${files[@]}"; do
+  nfile="${file/png/jpg}"
+  [[ -s ${nfile} ]] && {
+    echo "File ${file} has already been converted, removing the PNG..."
+    rm -f "${file}"
+    continue
+  }
+  echo "Converting ${file}..."
+  magick -quality 80 "${file}" "${nfile}"
+  [[ -s "${nfile}" ]] && {
+    echo "Removing original PNG to save space..."
+    rm -f "${file}"
+  }
+done
+
